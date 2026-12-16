@@ -1,505 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Arunkumar S | Cybersecurity & IT Manager</title>
 
+<meta name="description"
+content="Arunkumar S - IT Manager, Cybersecurity Professional, Microsoft 365 Administrator, Azure Specialist">
 
-
-
-Arunkumar S | Cybersecurity & IT Manager
-
-
-:root{
- --bg:#0a0f1f;
- --card:rgba(255,255,255,0.07);
- --text:#ffffff;
- --muted:#9ca3af;
- --accent:#00d4ff;
- --accent2:#4f46e5;
- --border:rgba(255,255,255,.15);
-}
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
- scroll-behavior:smooth;
-}
-body{
- font-family:'Segoe UI',sans-serif;
- color:var(--text);
- background:
- radial-gradient(circle at top left,#172554 0%,transparent 35%),
- radial-gradient(circle at bottom right,#312e81 0%,transparent 35%),
- #0a0f1f;
-}
-.container{
- max-width:1200px;
- margin:auto;
- padding:40px 20px;
-}
-header{
- text-align:center;
- padding:80px 20px;
-}
-.profile-pic{
- width:180px;
- height:180px;
- border-radius:50%;
- object-fit:cover;
- border:4px solid var(--accent);
- box-shadow:
- 0 0 20px var(--accent),
- 0 0 50px rgba(0,212,255,.3);
- animation:float 5s ease-in-out infinite;
-}
-@keyframes float{
-0%{transform:translateY(0);}
-50%{transform:translateY(-10px);}
-100%{transform:translateY(0);}
-}
-h1{
- margin-top:20px;
- font-size:3rem;
-}
-.subtitle{
- color:var(--muted);
- margin-top:15px;
- font-size:1.15rem;
-}
-#typing{
- color:var(--accent);
- font-weight:bold;
- font-size:1.2rem;
- display:block;
- margin-top:10px;
-}
-.btn{
- display:inline-block;
- margin:10px;
- padding:14px 24px;
- text-decoration:none;
- border-radius:50px;
- transition:.3s;
-}
-.btn-primary{
- background:var(--accent);
- color:#000;
- font-weight:700;
-}
-.btn-secondary{
- border:1px solid var(--accent);
- color:white;
-}
-.btn:hover{
- transform:translateY(-3px);
- box-shadow:0 0 20px rgba(0,212,255,.5);
-}
-.section-title{
- text-align:center;
- color:var(--accent);
- margin-bottom:30px;
- font-size:2rem;
-}
-.section-title::after{
- content:'';
- display:block;
- width:80px;
- height:3px;
- margin:10px auto;
- background:var(--accent);
-}
-.card{
- background:var(--card);
- backdrop-filter:blur(10px);
- padding:25px;
- border-radius:20px;
- border:1px solid var(--border);
- transition:.4s;
-}
-.card:hover{
- transform:translateY(-8px);
- box-shadow:0 10px 40px rgba(0,212,255,.15);
-}
-.grid{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
- gap:20px;
-}
-.skills{
- text-align:center;
-}
-.skills span{
- display:inline-block;
- margin:8px;
- padding:10px 18px;
- border-radius:30px;
- background:rgba(0,212,255,.15);
- border:1px solid rgba(0,212,255,.3);
-}
-.skills span:hover{
- background:var(--accent);
- color:black;
-}
-.stats{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
- gap:20px;
-}
-.stat-card{
- text-align:center;
-}
-.stat-card h2{
- color:var(--accent);
- font-size:2rem;
-}
-.timeline{
- border-left:3px solid var(--accent);
- padding-left:25px;
-}
-.timeline-item{
- margin-bottom:25px;
-}
-.timeline-item h3{
- color:var(--accent);
-}
-.progress{
- margin-bottom:20px;
-}
-.progress label{
- display:block;
- margin-bottom:6px;
-}
-.bar{
- background:#1f2937;
- height:12px;
- border-radius:10px;
-}
-.fill{
- height:12px;
- border-radius:10px;
- background:linear-gradient(
- 90deg,
- var(--accent),
- var(--accent2)
- );
-}
-input,textarea{
- width:100%;
- padding:12px;
- margin:10px 0;
- border:none;
- border-radius:10px;
- background:#111827;
- color:white;
-}
-button{
- background:var(--accent);
- color:black;
- padding:12px 20px;
- border:none;
- border-radius:10px;
- font-weight:bold;
- cursor:pointer;
+<style>
+:root {
+    --bg: #0a0f1f;
+    --card: rgba(255,255,255,0.07);
+    --text: #ffffff;
+    --muted: #9ca3af;
+    --accent: #00d4ff;
+    --accent2: #4f46e5;
+    --border: rgba(255,255,255,.15);
 }
 
-.contact-icons{
- display:flex;
- justify-content:center;
- gap:20px;
- flex-wrap:wrap;
- margin-top:20px;
-}
-button{
- background:var(--accent);
- color:black;
- padding:12px 20px;
- border:none;
- border-radius:10px;
- font-weight:bold;
- cursor:pointer;
-}
- 
-.contact-link{
- display:flex;
- align-items:center;
- gap:10px;
- padding:14px 24px;
- text-decoration:none;
- color:#ffffff;
- background:rgba(255,255,255,0.08);
- border:1px solid rgba(0,212,255,0.3);
- border-radius:50px;
- transition:all 0.3s ease;
- backdrop-filter:blur(10px);
-}
-.contact-link i{
- font-size:22px;
- color:#00d4ff;
-}
-.contact-link:hover{
- transform:translateY(-4px);
- background:#00d4ff;
- color:#000;
- box-shadow:0 0 20px rgba(0,212,255,0.6);
-}
-.contact-link:i{
- font-size:22px;
- color:#00d4ff;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
- 
-.contact-link{
- display:flex;
- align-items:center;
- gap:10px;
- padding:12px 20px;
- border-radius:50px;
- text-decoration:none;
- color:white;
- background:rgba(255,255,255,0.08);
- border:1px solid rgba(0,212,255,0.3);
- transition:all 0.3s ease;
-}
-.contact-link i{
- color:#00d4ff;
- font-size:22px;
-}
-.contact-link:hover{
- background:#00d4ff;
- color:#000;
- transform:translateY(-3px);
- box-shadow:0 0 20px rgba(0,212,255,0.4);
-}
- 
- 
-.contact-icons{
- display:flex;
- justify-content:center;
- gap:25px;
- flex-wrap:wrap;
- margin-top:20px;
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--text);
+    background:
+        radial-gradient(circle at top left, #172554 0%, transparent 35%),
+        radial-gradient(circle at bottom right, #312e81 0%, transparent 35%),
+        #0a0f1f;
 }
 
-footer{
- text-align:center;
- margin-top:60px;
- padding:30px;
- border-top:1px solid rgba(255,255,255,.1);
- color:#94a3b8;
-}
-@media(max-width:768px){
-h1{
-font-size:2rem;
-}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
 }
 
+header {
+    text-align: center;
+    padding: 80px 20px;
+}
 
+h1 {
+    margin-top: 20px;
+    font-size: 3rem;
+}
 
+.subtitle {
+    color: var(--muted);
+    margin-top: 15px;
+    font-size: 1.15rem;
+}
 
-Arunkumar S
+#typing {
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: block;
+    margin-top: 10px;
+}
 
-IT Manager | IT Infrastructure | Networking | Cybersecurity | Team Leadership | Cloud & Security
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 14px 24px;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: .3s;
+}
 
+.btn-primary {
+    background: var(--accent);
+    color: #000;
+    font-weight: 700;
+}
 
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(0,212,255,.5);
+}
 
+.section-title {
+    text-align: center;
+    color: var(--accent);
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
 
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    margin: 10px auto;
+    background: var(--accent);
+}
+
+.card {
+    background: var(--card);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 40px rgba(0,212,255,.15);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.skills {
+    text-align: center;
+}
+
+.skills span {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 18px;
+    border-radius: 30px;
+    background: rgba(0,212,255,.15);
+    border: 1px solid rgba(0,212,255,.3);
+}
+
+.skills span:hover {
+    background: var(--accent);
+    color: black;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    text-align: center;
+}
+
+.stat-card h2 {
+    color: var(--accent);
+    font-size: 2rem;
+}
+
+.timeline {
+    border-left: 3px solid var(--accent);
+    padding-left: 25px;
+}
+
+.timeline-item {
+    margin-bottom: 25px;
+}
+
+.timeline-item h3 {
+    color: var(--accent);
+}
+
+.progress {
+    margin-bottom: 20px;
+}
+
+.progress label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.bar {
+    background: #1f2937;
+    height: 12px;
+    border-radius: 10px;
+}
+
+.fill {
+    height: 12px;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        var(--accent),
+        var(--accent2)
+    );
+}
+
+/* CONTACT BUTTONS */
+
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 14px 24px;
+
+    text-decoration: none;
+    color: #ffffff;
+
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(0,212,255,0.3);
+
+    border-radius: 50px;
+
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+    transform: translateY(-4px);
+    background: #00d4ff;
+    color: #000000;
+    box-shadow: 0 0 20px rgba(0,212,255,0.6);
+}
+
+footer {
+    text-align: center;
+    margin-top: 60px;
+    padding: 30px;
+    border-top: 1px solid rgba(255,255,255,.1);
+    color: #94a3b8;
+}
+
+@media(max-width:768px) {
+    h1 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Arunkumar S</h1>
+
+<p class="subtitle">
+IT Manager | IT Infrastructure | Networking |
+Cybersecurity | Team Leadership | Cloud & Security
+</p>
+
+<span id="typing"></span>
+
+<div style="margin-top:20px">
+
+<a href="https://www.linkedin.com/in/arunkumars2/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="btn btn-primary">
 LinkedIn
+</a>
+
+</div>
+
+</header>
 
 
+<div class="container">
 
+<!-- ABOUT ME -->
 
+<section>
 
+<h2 class="section-title">About Me</h2>
 
-About Me
+<div class="card">
 
-
+<p>
 Experienced IT Manager with expertise in Cybersecurity,
-Microsoft 365, Azure, Infrastructure Operations, 
+Microsoft 365, Azure, Infrastructure Operations,
 IT Service Delivery, Active Directory,
 Networking, Identity Management, and Digital Transformation.
+
 Focused on securing enterprise environments while enabling business growth.
+</p>
+
+</div>
+
+</section>
 
 
+<!-- PROFESSIONAL HIGHLIGHTS -->
+
+<section>
+
+<h2 class="section-title">Professional Highlights</h2>
+
+<div class="stats">
+
+<div class="card stat-card">
+<h2>10+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="card stat-card">
+<h2>1000+</h2>
+<p>Users Supported</p>
+</div>
+
+<div class="card stat-card">
+<h2>50+</h2>
+<p>Infrastructure Projects</p>
+</div>
+
+<div class="card stat-card">
+<h2>24x7</h2>
+<p>Critical Support</p>
+</div>
+
+</div>
+
+</section>
 
 
-Professional Highlights
+<!-- TECHNICAL SKILLS -->
+
+<section>
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+
+<span>Cybersecurity</span>
+<span>Microsoft 365</span>
+<span>Azure</span>
+<span>Microsoft Entra ID</span>
+<span>Windows Server</span>
+<span>Active Directory</span>
+<span>SOC Operations</span>
+<span>Networking</span>
+<span>VPN</span>
+<span>Firewall</span>
+<span>Penetration Testing</span>
+<span>Threat Detection & Analysis</span>
+<span>Endpoint Security</span>
+<span>IT Management</span>
+
+</div>
+
+</section>
 
 
-10+
-Years Experience
+<!-- SKILL PROFICIENCY -->
+
+<section>
+
+<h2 class="section-title">Skill Proficiency</h2>
+
+<div class="card">
+
+<div class="progress">
+<label>Cybersecurity</label>
+<div class="bar">
+<div class="fill" style="width:95%"></div>
+</div>
+</div>
+
+<div class="progress">
+<label>Microsoft 365</label>
+<div class="bar">
+<div class="fill" style="width:95%"></div>
+</div>
+</div>
+
+<div class="progress">
+<label>Azure</label>
+<div class="bar">
+<div class="fill" style="width:90%"></div>
+</div>
+</div>
+
+<div class="progress">
+<label>Networking</label>
+<div class="bar">
+<div class="fill" style="width:92%"></div>
+</div>
+</div>
+
+<div class="progress">
+<label>Leadership</label>
+<div class="bar">
+<div class="fill" style="width:95%"></div>
+</div>
+</div>
+
+</div>
+
+</section>
 
 
-1000+
-Users Supported
+<!-- CERTIFICATIONS -->
 
+<section>
 
-50+
-Infrastructure Projects
+<h2 class="section-title">Certifications</h2>
 
+<div class="grid">
 
-24x7
-Critical Support
+<div class="card">Microsoft 365</div>
 
+<div class="card">Azure Fundamentals</div>
 
+<div class="card">Cybersecurity Professional</div>
 
-
-Technical Skills
-
-Cybersecurity
-Microsoft 365
-Azure
-Microsoft Entra ID
-Windows Server
-Active Directory
-SOC Operations
-Networking
-VPN
-Firewall
-Penetration Testing
-Threat Detection & Analysis
-Endpoint Security
-IT Management
-
-
-
-Skill Proficiency
-
-
-Cybersecurity
-
-
-
-Microsoft 365
-
-
-
-Azure
-
-
-
-Networking
-
-
-
-Leadership
-
-
-
-
-
-Certifications
-
-Microsoft 365
-Azure Fundamentals
-Cybersecurity Professional
+<div class="card">
 Certified IT Infrastructure and Cyber SOC Analyst
-Cybersecurity
-Cyber Threat Management
+</div>
+
+<div class="card">Cybersecurity</div>
+
+<div class="card">Cyber Threat Management</div>
+
+</div>
+
+</section>
 
 
+<!-- EXPERIENCE -->
 
-Experience Timeline
+<section>
+
+<h2 class="section-title">Experience Timeline</h2>
+
+<div class="card timeline">
+
+<div class="timeline-item">
+
+<h3>IT Manager</h3>
+
+<p>
+Infrastructure Operations, M365, Azure,
+Security Governance.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>Senior Infrastructure Engineer</h3>
+
+<p>
+Server Administration, Network Operations
+and Service Delivery.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>System Administrator</h3>
+
+<p>
+Active Directory, Windows Server
+and Technical Support.
+</p>
+
+</div>
+
+</div>
+
+</section>
 
 
-IT Manager
-Infrastructure Operations, M365, Azure, Security Governance.
+<!-- FEATURED PROJECTS -->
 
+<section>
 
-Senior Infrastructure Engineer
-Server Administration, Network Operations and Service Delivery.
+<h2 class="section-title">Featured Projects</h2>
 
+<div class="grid">
 
-System Administrator
-Active Directory, Windows Server and Technical Support.
+<div class="card">
 
+<h3>Microsoft 365 Migration</h3>
 
-
-
-Featured Projects
-
-
-Microsoft 365 Migration
+<p>
 Enterprise migration and collaboration transformation.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Cybersecurity Enhancement</h3>
+
+<p>
+MFA rollout, awareness campaigns,
+endpoint hardening.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Infrastructure Modernization</h3>
+
+<p>
+Server, storage and network upgrades
+for business continuity.
+</p>
+
+</div>
+
+</div>
+
+</section>
 
 
-Cybersecurity Enhancement
-MFA rollout, awareness campaigns, endpoint hardening.
+<!-- CONTACT SECTION - FIXED -->
+
+<section>
+
+<h2 class="section-title">Contact</h2>
+
+<div class="card">
+
+<div class="contact-icons">
+
+<!-- EMAIL BUTTON -->
+
+<a href="mailto:arunkumaris123@gmail.com"
+   class="contact-link">
+Email
+</a>
 
 
+<!-- WHATSAPP BUTTON - FIXED -->
 
-Infrastructure Modernization
-Server, storage and network upgrades for business continuity.
-
-
-
-
-Contact
-
-
-
- 
- <i></i>
- Email 
- 
- </i>
- <i></i>
- WhatsApp
- .contact-links {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 30px;
-  flex-wrap: wrap;
-}
-
-.contact-btn {
-  display: inline-block;
-  padding: 16px 38px;
-  background: #444b68;
-  color: #ffffff;
-  border: 1px solid #168bc0;
-  border-radius: 50px;
-  text-decoration: none;
-  font-size: 18px;
-  transition: 0.3s;
-}
-
-.contact-btn:hover {
-  background: #00cfff;
-  color: #111827;
-}
- 
- <i></i>
- LinkedIn
- 
+<a href="https://wa.me/918792227207"
+   class="contact-link"
+   target="_blank"
+   rel="noopener noreferrer">
+WhatsApp
+</a>
 
 
- 
+<!-- LINKEDIN BUTTON -->
+
+<a href="https://www.linkedin.com/in/arunkumars2/"
+   class="contact-link"
+   target="_blank"
+   rel="noopener noreferrer">
+LinkedIn
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
 
 
+<!-- FOOTER -->
 
+<footer>
 
-
-
-Arunkumar S | Microsoft 365 | Azure | Cybersecurity | IT Leadership
+<p>
+Arunkumar S | Microsoft 365 | Azure |
+Cybersecurity | IT Leadership
+</p>
 
 <br>
-© 2026 All Rights Reserved
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
 
 
-const roles=[
-"IT Manager",
-"Cybersecurity Professional",
-"Microsoft 365 Administrator",
-"Azure Administrator",
-"Infrastructure Specialist",
-"SOC Analyst"
+<!-- TYPING ANIMATION -->
+
+<script>
+
+const roles = [
+    "IT Manager",
+    "Cybersecurity Professional",
+    "Microsoft 365 Administrator",
+    "Azure Administrator",
+    "Infrastructure Specialist",
+    "SOC Analyst"
 ];
-let i=0;
-setInterval(()=>{
-document.getElementById("typing").innerText=roles[i];
-i=(i+1)%roles.length;
-},2000);
 
-<i></i>
+let i = 0;
 
+const typing = document.getElementById("typing");
 
+typing.textContent = roles[i];
 
-can you change it for me&#32;
+setInterval(() => {
+
+    i = (i + 1) % roles.length;
+
+    typing.textContent = roles[i];
+
+}, 2000);
+
+</script>
+
+</body>
+</html>
